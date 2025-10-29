@@ -1,0 +1,120 @@
+
+/* CSS basico */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 100px;
+
+}
+header{
+    background-color: #2c2a2a;
+    color: white;
+}
+header h1{
+    padding: 20px;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 150px;
+}
+
+ul{
+    list-style: none;
+
+}
+li{
+    margin-bottom: 8px;
+    background-color: antiquewhite;
+    width: 240px;
+    height: auto;
+    padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+a:hover{
+    color: gray;
+}
+
+aside h2{
+    font-size: 100px;
+}
+
+footer{
+    background-color: #2c2a2a;
+    color: white;
+    padding-bottom: 50px;
+    padding-top: 20px;
+}
+footer p{
+    padding-left: 5%;
+}
+
+/* Responsive Web css */
+
+
+section::after{  /* despues del contenedor "section" se aplicaran los siguientes parametros: */
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Diseño para telefono convencional */
+[class*="col-"]{
+    float: left;
+    padding: 20px;
+    width: 85%;
+    margin: 0 auto;
+
+}
+
+/* Diseño para tablets convencionales */
+@media only screen and (min-width: 600px){
+    .col-s-1{width: 8.33%;}     /* primera columna */
+    .col-s-2{width: 16.33%;}    /* segunda columna */
+    .col-s-3{width: 25%;}       /* tercera columna */
+    .col-s-4{width: 33.33%;}    /* cuarta columna */
+    .col-s-5{width: 41.66%;}    /* quinta columna */
+    .col-s-6{width: 50%;}       /* sexta columna */
+    .col-s-7{width: 58.33%;}    /* septima columna */
+    .col-s-8{width: 66.66%;}    /* octava columna */
+    .col-s-9{width: 75%;}       /* novena columna */
+    .col-s-10{width: 83.33%;}   /* decima columna */
+    .col-s-11{width: 91.63%;}   /* segunda columna */
+    .col-s-12{width: 100%;}     /* segunda columna */
+    aside{
+        margin-left: 40px;}
+    section{
+            margin-top: 15vh
+        }
+    
+}
+
+
+    /*Diseño para pc*/
+    @media only screen and (min-width: 768px){
+    .col-1 {width: 8.33%;}     /* primera columna */
+    .col-2 {width: 16.33%;}    /* segunda columna */
+    .col-3 {width: 25%;}       /* tercera columna */
+    .col-4 {width: 33.33%;}    /* cuarta columna */
+    .col-5 {width: 41.66%;}    /* quinta columna */
+    .col-6 {width: 50%;}       /* sexta columna */
+    .col-7 {width: 58.33%;}    /* septima columna */
+    .col-8 {width: 66.66%;}    /* octava columna */
+    .col-9 {width: 75%;}       /* novena columna */
+    .col-10 {width: 83.33%;}   /* decima columna */
+    .col-11 {width: 91.63%;}   /* segunda columna */
+    .col-12 {width: 100%;}     /* segunda columna */
+    section{
+        margin-top: 15vh
+    }
+};

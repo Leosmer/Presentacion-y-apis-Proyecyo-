@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 500px;
+    height: auto;
+    background: #fafafa10;
+    backdrop-filter: blur(0.6rem) ;
+    border-radius: 10px;
+
+}
+body{
+    background-image: url(../img/camping-7947056_1920.jpg);
+    background-position:center center ;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-attachment:fixed ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container h1{
+    text-align: center;
+    margin-top: 10px;
+}
+.container .btns{
+display: flex;
+justify-content: space-between;
+margin-left: 15%;
+margin-right: 15%;
+margin-top: 35px;
+margin-bottom:20px;
+}
+#coordenadas{
+    text-align:center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}

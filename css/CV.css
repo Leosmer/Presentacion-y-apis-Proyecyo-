@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: rgb(89, 89, 89);
+}
+body{
+    width: 85% ;
+    max-width: 850px;
+    margin: 0 auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+h1{
+    color: rgb(89, 89, 89);
+}
+h1 b{
+    color: rgb(38, 38, 38);
+}
+
+li{
+    list-style: none;
+}
+a{
+    color: black;
+}
+
+.contactos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 45px;
+}
+article p {
+    max-width: 800px;
+    max-height: 300px;
+}
+section div{
+    margin-top: 8px;
+}
+
+.intro{
+    margin-top:20px ;
+}
+.educacion{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+h2{
+    color: #228B22;
+}
+
+.actividades{
+    margin-top: 30px;
+}
